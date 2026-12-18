@@ -10,3 +10,11 @@ strictDepBuilds: true
 # Neue Versionen erst nach 7 Tagen installieren (Minuten). Schützt vor
 # kompromittierten Releases, die meist innerhalb weniger Tage entdeckt werden.
 minimumReleaseAge: 10080
+
+# Sicherheits-Overrides für transitive Abhängigkeiten (Dependabot-Warnungen
+# vom 18.12.2026). Dependabot kann diese Pakete nicht selbst anheben, weil sie
+# nur indirekt eingebunden sind; ohne Override bleibt der Lauf rot.
+overrides:
+  cross-spawn@>=7.0.0 <7.1.1: ^7.1.1
+  minimatch@>=7.0.0 <11.0.8: ^11.0.8
+  semver@>=7.0.0 <7.8.6: ^7.8.6
