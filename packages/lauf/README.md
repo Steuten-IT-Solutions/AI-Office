@@ -18,7 +18,7 @@ steckt** und **wie ein Lauf darin endet**.
 | Hintergrundaufgaben | aus über `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS=1` | E32 |
 | Bash-Sandbox | **aus**; sie startet im gehärteten Container nicht, der CEO hat R5 am 19.11.2026 akzeptiert | `spikes/ergebnisse/S1a.md` |
 | Managed Settings | **nicht im Image**; nur der leere Einhängepunkt `/etc/claude-code` (siehe unten) | E50, plan.md Kap. 5.7 |
-| pnpm | 10.34.8 über Corepack im Image abgelegt, lädt im Lauf nichts nach | `package.json` (`packageManager`), E29 |
+| pnpm | 10.34.10 über Corepack im Image abgelegt, lädt im Lauf nichts nach | `package.json` (`packageManager`), E29 |
 | Werkzeuge | `git`, `ripgrep`, `tini`; kein `curl`, kein `bubblewrap` | – |
 | Nutzer | `agent`, UID/GID 10001 | wie in den Spikes |
 

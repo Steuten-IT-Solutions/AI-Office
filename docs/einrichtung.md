@@ -160,7 +160,7 @@ cd AI-Office
 pnpm install --frozen-lockfile --ignore-scripts
 ```
 
-Beim ersten Aufruf fragt Corepack, ob es pnpm 10.34.8 herunterladen darf: mit `Y` bestätigen.
+Beim ersten Aufruf fragt Corepack, ob es pnpm 10.34.10 herunterladen darf: mit `Y` bestätigen.
 
 ### 3.3 S1c und S1d ausführen
 

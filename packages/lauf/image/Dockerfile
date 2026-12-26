@@ -38,7 +38,7 @@ COPY --from=cli /usr/local/bin/claude /usr/local/bin/claude
 
 # pnpm für Werkbank-Läufe, fest auf die Version aus package.json (packageManager) und im Image
 # abgelegt: Im Lauf gibt es nur den lesenden Registry-Cache (E29), Corepack soll dort nichts laden.
-ARG PNPM_VERSION=10.34.8
+ARG PNPM_VERSION=10.34.10
 ENV COREPACK_HOME=/opt/corepack \
     COREPACK_ENABLE_DOWNLOAD_PROMPT=0 \
     COREPACK_ENABLE_AUTO_PIN=0
